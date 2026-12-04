@@ -89,18 +89,18 @@ First, create a document (e.g. Google Doc) that's shared with your coach and you
 
 Then, start by designing the Core Identity for the character, which should include:
 
-- Character Name: [Insert Name]
-- Animation Style: [e.g., stylized 3D CG animation, 2D painterly anime, illustrated graphic-novel 2D, stop-motion claymation]
-- Core Vibe/Keywords: [e.g., curious and bold, nocturnal and inventive, serene yet fiercely determined]
-- Key Visual Features: [e.g., braided golden-vine headband and flowing ivory tunic, brass-rimmed nocturnal goggles and patched leather tool harness, carries a glowing relic lantern from the Palace of Green Porcelain]
+- **Character Name:** [Insert Name]
+- **Animation Style:** [e.g., stylized 3D CG animation, 2D painterly anime, illustrated graphic-novel 2D, stop-motion claymation]
+- **Core Vibe/Keywords:** [e.g., curious and bold, nocturnal and inventive, serene yet fiercely determined]
+- **Key Visual Features:** [e.g., braided golden-vine headband and flowing ivory tunic, brass-rimmed nocturnal goggles and patched leather tool harness, carries a glowing relic lantern from the Palace of Green Porcelain]
 
 These characteristics will guide all the visuals we create for the teaser.
 
 Next, create a description of your character. Focus on **one original protagonist** whose silhouette, wardrobe, and attitude unmistakably read as either an **Eloi** or a **Morlock**, and make the description detailed enough so that we can achieve consistency from shot to shot in the teaser.
 
-Now, we'll craft an overall narrative with a **clear story arc** (who they are, what drives them, and what changes) that adds a **new twist to the universe of 802,701 AD**—a discovery, secret, ambition, or disruption that reshapes how viewers see the Overworld and Underworld. Bring this to life by creating textual descriptions of at least three scenes for a teaser describing what happens in each scene and how the character moves through their world - rooted in either the sunlit Overworld or the subterranean Underworld, even if their story draws them toward **the White Sphinx**, down **the Great Wells**, or out to **the Palace of Green Porcelain**.
+Now, we'll craft an overall narrative with a **clear story arc** (who they are, what drives them, and what changes) that adds a **new twist to the universe of 802,701 AD**—a discovery, secret, ambition, or disruption that reshapes how viewers see the Overworld and Underworld. Bring this to life by creating textual descriptions of **at least three scenes** for a teaser describing what happens in each scene and how the character moves through their world - rooted in either the sunlit Overworld or the subterranean Underworld, even if their story draws them toward **the White Sphinx**, down **the Great Wells**, or out to **the Palace of Green Porcelain**.
 
-And finally, create a title and stinger (brief, punchy tagline) for the character that leaves a lasting impression. We'll use that text in our final teaser video.
+And finally, create a title card and stinger (a brief, punchy tagline) for the character that leaves a lasting impression. We'll use that text in our final teaser video.
 
 > [!NOTE]  
 > Using Gemini in this challenge is fair game, but if you want to flex your creative muscles and do your own writing, please feel free to.
@@ -110,7 +110,7 @@ And finally, create a title and stinger (brief, punchy tagline) for the characte
 - You have created a core identity for a single new **Eloi** or **Morlock** character with the attributes: Character Name, Animation Style, Core Vibe/Keywords, Key Visual Features.
 - You have created a detailed narrative with a clear story arc that introduces a fresh twist to the universe of 802,701 AD.
 - You have created a text description/script for at least three scenes that introduce the character into the show.
-- You have created a title and stinger for the character that leaves a lasting impression.
+- You have created a title card and stinger for the character that leaves a lasting impression.
 - Your work is stored in a shared document (e.g. Google Doc) that's accessible by your team.
 
 ### Learning Resources
@@ -120,7 +120,7 @@ And finally, create a title and stinger (brief, punchy tagline) for the characte
 
 ### Tips
 
-- Focus on your story and keep in mind that you have 45-60 seconds to tell that story.
+- Focus on your story and keep in mind that you have 20-60 seconds to tell that story.
 - Don't try to squeeze too many different things in a single scene.
 - Using Gemini is fair game, but make sure that you keep its output brief and clear.
 - Although Gemini will help with inspiration, it will generate similar (and rather bland) ideas if you enter the challenge description verbatim.
@@ -188,7 +188,7 @@ Once finished, store your favorite clips for each scene in the storage bucket pr
 ### Success Criteria
 
 - High-quality video clips for each of the storyboard scenes are generated.
-- The total runtime for the video clips should be 45-60 seconds (min: 30 seconds and max: 1 minute).
+- The total runtime for your video should be 20-60 seconds
 - The video aesthetics, mood, and color palette are highly consistent with the corresponding static images.
 - The motion depicted is smooth and realistic.
 - When viewed in sequence, the clips form a coherent narrative, with logical transitions.
@@ -214,11 +214,11 @@ You have all your visual components. Now it's time for post-production. In this 
 
 Using a video editor of your preference, stitch together the video clips you created in Challenge 3. The goal is to create a single, cohesive video file that flows logically and tells the intended story.
 
-To close out the teaser, add in the character's name and any other static graphics you created in Challenge 2. Don't forget to add your stinger or punchline here as well.
+To close out the teaser, add in the character's name and any other static graphics you created in Challenge 2. Don't forget to add your title card and stinger here as well.
 
 ### Success Criteria
 
-- The video is around 45-60 seconds long (min: 30 seconds and max: 1.25 minutes).
+- The video is 20-60 seconds long
 - The video tells a coherent story, using the shots generated in the previous challenge.
 - The final assembled video is free of jarring cuts, ridiculous transitions (no star wipes!), or continuity errors.
 
@@ -239,7 +239,7 @@ First, write a short, compelling script for your teaser. The script should consi
 > [!NOTE]  
 > Once again, Gemini is fair game to generate the script, but you're also free to use your own writing creativity.
 
-Next, use the Agent Platform Gemini TTS model to generate the voice-overs from your script.
+Next, use the **Gemini Flash TTS** model to generate the voice-overs from your script.
 
 Finally, add these audio tracks to the video you assembled in Challenge 4 in the proper places in your video sequence timeline.
 
@@ -261,7 +261,7 @@ Music is an important layer of emotion in your teaser. To complete your masterpi
 
 ### Description
 
-Using the Agent Platform Lyria model, generate a music track for the entire teaser.
+Using the Lyria Pro model, generate a music track for the entire teaser.
 
 Once you have a track you're happy with, add it as a final audio layer to your video sequence timeline. Make sure to balance the volume so that the music complements the voice-overs without overpowering them.
 
