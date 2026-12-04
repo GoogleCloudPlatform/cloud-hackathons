@@ -24,6 +24,8 @@ Teams are not left on their own to solve the challenges. Coaches work with each 
   > We'll analyze multimodal data to detect crashes and find the drivers that were involved by using Gemini.
 - [Easy Ads: From Concept to Creation with GenMedia](./hacks/genmedia-on-gcp/README.md)
   > In this hack, we'll step into the role of a creative director at a cutting-edge ad agency. Our mission is to create a compelling 20-30 second video advertisement for a revolutionary new product using Google Cloud's generative AI tools.
+- [Chronicles of 802,701 AD: From Concept to Creation with GenMedia](./hacks/genmedia-omni/README.md)
+  > We'll take on the role of a member of the creative team for the animated series *Chronicles of 802,701 AD*, a stylized sci-fi reimagining of H.G. Wells's classic *The Time Machine*. The mission is to create a compelling teaser for a new character joining the show, using GenMedia tooling on Google Cloud.
 - [Introduction to Agents with ADK](./hacks/adk-intro/README.md)
   > **UPDATED FOR ADK 2** This is an introduction to Agentic AI using Agent Development Kit (ADK) framework. We'll be introducing various ADK concepts step-by-step, starting with a single agent and progressively building a tool-using, collaborative multi-agent system.
 - [Custom ADK Agents and Gemini Enterprise app](./hacks/adk-ge/README.md)
