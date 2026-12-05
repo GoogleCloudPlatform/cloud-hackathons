@@ -96,7 +96,7 @@ Then, start by designing the Core Identity for the character, which should inclu
 
 These characteristics will guide all the visuals we create for the teaser.
 
-Next, create a description of your character. Focus on **one original protagonist** whose silhouette, wardrobe, and attitude unmistakably read as either an **Eloi** or a **Morlock**, and make the description detailed enough so that we can achieve consistency from shot to shot in the teaser.
+Next, create a description of your character. Focus on **one original protagonist**. Your protagonist can be an **Eloi** or a **Morlock** or something completely different, eg: the Time Traveler who journeys to this world from the past and has their own backstory. Make the description detailed enough so that we can achieve consistency from shot to shot in the teaser.
 
 Now, we'll craft an overall narrative with a **clear story arc** (who they are, what drives them, and what changes) that adds a **new twist to the universe of 802,701 AD**—a discovery, secret, ambition, or disruption that reshapes how viewers see the Overworld and Underworld. Bring this to life by creating textual descriptions of **at least three scenes** for a teaser describing what happens in each scene and how the character moves through their world - rooted in either the sunlit Overworld or the subterranean Underworld, even if their story draws them toward **the White Sphinx**, down **the Great Wells**, or out to **the Palace of Green Porcelain**.
 
