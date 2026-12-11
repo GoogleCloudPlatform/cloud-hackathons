@@ -58,21 +58,3 @@ resource "google_project_iam_member" "imageuser_role" {
   role    = "roles/compute.imageUser"
   member  = "serviceAccount:${local.project.number}@cloudservices.gserviceaccount.com"
 }
-
-resource "google_project_iam_member" "default_compute_owner_role" {
-  project = local.host_project.id
-  role    = "roles/owner"
-  member  = "serviceAccount:${local.project.number}-compute@developer.gserviceaccount.com"
-}
-
-resource "google_project_iam_member" "default_compute_serviceaccountuser_role" {
-  project = local.host_project.id
-  role    = "roles/iam.serviceAccountUser"
-  member  = "serviceAccount:${local.project.number}-compute@developer.gserviceaccount.com"
-}
-
-resource "google_project_iam_member" "default_compute_serviceaccounttokencreator_role" {
-  project = local.host_project.id
-  role    = "roles/iam.serviceAccountTokenCreator"
-  member  = "serviceAccount:${local.project.number}-compute@developer.gserviceaccount.com"
-}
