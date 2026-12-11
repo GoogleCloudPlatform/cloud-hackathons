@@ -73,15 +73,6 @@ resource "google_storage_bucket_object" "bucket_object_3" {
   depends_on    = [google_storage_bucket.bucket_recipes]
 }
 
-data "google_iam_policy" "user" {
-  binding {
-    role = "roles/storage.admin"
-    members = [
-        "allUsers",
-    ] 
-  }
-}
-
 resource "google_storage_bucket_iam_policy" "policy_one" {
   bucket = "${google_storage_bucket.bucket.name}"
   policy_data = "${data.google_iam_policy.user.policy_data}"

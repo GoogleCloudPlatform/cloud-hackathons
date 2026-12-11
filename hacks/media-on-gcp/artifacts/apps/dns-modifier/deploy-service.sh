@@ -9,5 +9,4 @@ echo "Deploying the service: $SERVICE_NAME..."
 gcloud run deploy "$SERVICE_NAME" \
     --source . \
     --platform managed \
-    --region "$REGION" \
-    --allow-unauthenticated
+    --region "$REGION" 
